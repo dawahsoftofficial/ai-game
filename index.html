@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadows of Growth</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="game">
+    <header id="header">
+      <h1 id="chapter-title">Chapter 1: Childhood</h1>
+      <div id="stats">
+        <span id="reputation">Reputation: 0</span>
+      </div>
+    </header>
+
+    <main id="scene">
+      <canvas id="world" width="640" height="360"></canvas>
+      <div id="scene-text"></div>
+      <div id="choices"></div>
+    </main>
+  </div>
+
+  <script src="js/gameState.js"></script>
+  <script src="js/dialogueEngine.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/chapters/chapter1.js"></script>
+  <script>
+    startChapter1();
+  </script>
+</body>
+</html>
